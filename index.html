@@ -137,6 +137,11 @@
   .hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
   .hero-photo-mobile{display:none}
   .br-sp{display:none}
+  .media-feature{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center;
+    margin-top:40px;padding:24px;background:var(--white);border:1px solid var(--line);border-radius:14px}
+  .media-feature img{width:100%;border-radius:8px;border:1px solid var(--line)}
+  .media-feature h3{font-size:18px;margin-bottom:6px}
+  .media-feature .meta{font-size:13px;color:#5d6c6f;margin-top:10px}
   .media{margin-top:40px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
   .media img{width:100%;object-fit:cover}
   .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:40px}
@@ -162,6 +167,8 @@
     .hero-photo-mobile img{aspect-ratio:auto;height:auto;object-fit:contain}
     .split{grid-template-columns:1fr;gap:24px}
     .steps{grid-template-columns:1fr}
+    .media-feature{grid-template-columns:1fr;gap:18px}
+    .media-feature img{max-width:200px;margin:0 auto}
   }
 
   footer{padding:40px 0;background:var(--teal-deep);color:#cfe0e1;font-size:13px}
@@ -597,6 +604,17 @@
         <div class="caption"><span data-en>Children in Aceh, Indonesia, January 2026. Delivered in cooperation with JAFS.</span><span data-jp>インドネシア・アチェ州にて（2026年1月）。JAFSさんとの協働でお届けしました。</span></div>
       </div>
     </div>
+
+    <div class="media-feature">
+      <img src="asianet-cover.jpg" alt="JAFS newsletter Asia Net, issue 166, Summer 2026">
+      <div>
+        <div class="sec-eyebrow" data-en style="margin-bottom:4px">Featured in print</div>
+        <div class="sec-eyebrow" data-jp style="margin-bottom:4px">掲載情報</div>
+        <h3><span data-en>Featured in JAFS' newsletter “Asia Net”</span><span data-jp>JAFS会報誌「アジアネット」に掲載されました</span></h3>
+        <p><span data-en>Our work was featured in the article “Living protected by water, lives protected by water” in Asia Net, the newsletter of JAFS (the Asian Association of Friendship Society).</span><span data-jp>JAFS（公益社団法人アジア協会アジア友の会）の会報誌「アジアネット」に、記事「水で守る暮らし 水が守る命」として取り上げていただきました。</span></p>
+        <p class="meta"><span data-en>Asia Net — News &amp; Reports, No. 166, Summer 2026.</span><span data-jp>アジアネット NEWS &amp; REPORTS 166号（2026年夏）</span></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -632,6 +650,10 @@
         <dt data-en>Email</dt><dt data-jp>メール</dt>
         <dd><a href="mailto:safe-water180@d-fluff.jp">safe-water180@d-fluff.jp</a></dd>
       </div>
+      <div class="contact-block">
+        <dt data-en>Official website</dt><dt data-jp>公式サイト</dt>
+        <dd><a href="https://d-fluff.jp/" target="_blank" rel="noopener">d-fluff.jp</a></dd>
+      </div>
     </div>
   </div>
 </section>
@@ -640,7 +662,7 @@
 
 <footer>
   <div class="wrap">
-    <div>© 2026 D-Fluff Inc. &nbsp;·&nbsp; <span data-en>Patented silver-zeolite water disinfection technology.</span><span data-jp>特許取得済み 銀型ゼオライト水質除菌技術。</span></div>
+    <div>© 2026 D-Fluff Inc. &nbsp;·&nbsp; <a href="https://d-fluff.jp/" target="_blank" rel="noopener" data-en>Official site: d-fluff.jp</a><a href="https://d-fluff.jp/" target="_blank" rel="noopener" data-jp>公式サイト: d-fluff.jp</a> &nbsp;·&nbsp; <span data-en>Patented silver-zeolite water disinfection technology.</span><span data-jp>特許取得済み 銀型ゼオライト水質除菌技術。</span></div>
     <div><a href="#top" data-en>Back to top ↑</a><a href="#top" data-jp>ページ上部へ ↑</a></div>
   </div>
 </footer>
